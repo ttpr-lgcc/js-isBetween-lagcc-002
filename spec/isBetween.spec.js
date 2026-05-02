@@ -1,5 +1,6 @@
 'use strict';
 
+
 describe('isBetween', function() {
   describe( "#isBetween", function() {
     it("should return true if the number is between the two numbers", function() {
